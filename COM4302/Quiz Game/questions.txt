@@ -1,0 +1,10 @@
+What is the capital of France?,Paris,London,Berlin,Madrid
+Which planet is known as the Red Planet?,Mars,Venus,Jupiter,Saturn
+What is 5 + 7?,12,10,13,11
+Who wrote 'Romeo and Juliet'?,William Shakespeare,Charles Dickens,Mark Twain,Jane Austen
+What is the largest ocean on Earth?,Pacific Ocean,Atlantic Ocean,Indian Ocean,Arctic Ocean
+Which element has the chemical symbol 'O'?,Oxygen,Gold,Silver,Iron
+In which year did World War II end?,1945,1918,1939,1963
+What is the fastest land animal?,Cheetah,Lion,Tiger,Horse
+How many continents are there on Earth?,7,5,6,8
+Which language is primarily used for Android app development?,Kotlin,Swift,PHP,C#
